@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.git
+.gitignore
+Dockerfile
+.dockerignore
+.npm
+npm-debug.log
+yarn-error.log
+.agents
+.gemini
+README.md

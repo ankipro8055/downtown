@@ -1,0 +1,3359 @@
+{
+  "menu": [
+    {
+      "id": "v1-s",
+      "name": "Margherita (S)",
+      "description": "Tomato & Herb",
+      "price": 130,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Margherita Pizza.JPG",
+      "popular": true
+    },
+    {
+      "id": "v1-m",
+      "name": "Margherita (M)",
+      "description": "Tomato & Herb",
+      "price": 269,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Margherita Pizza.JPG"
+    },
+    {
+      "id": "v1-l",
+      "name": "Margherita (L)",
+      "description": "Tomato & Herb",
+      "price": 429,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Margherita Pizza.JPG"
+    },
+    {
+      "id": "v2-s",
+      "name": "Double Cheese Pizza (S)",
+      "description": "Classic Pizza with Single Topping of Your Choice",
+      "price": 190,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Double Cheese Pizza.JPG"
+    },
+    {
+      "id": "v2-m",
+      "name": "Double Cheese Pizza (M)",
+      "description": "Classic Pizza with Single Topping of Your Choice",
+      "price": 349,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Double Cheese Pizza.JPG"
+    },
+    {
+      "id": "v2-l",
+      "name": "Double Cheese Pizza (L)",
+      "description": "Classic Pizza with Single Topping of Your Choice",
+      "price": 499,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Double Cheese Pizza.JPG"
+    },
+    {
+      "id": "v3-s",
+      "name": "Paneer & Corn Pizza (S)",
+      "description": "Makhani Paneer & Corn",
+      "price": 199,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Paneer & Corn Pizza.JPG"
+    },
+    {
+      "id": "v3-m",
+      "name": "Paneer & Corn Pizza (M)",
+      "description": "Makhani Paneer & Corn",
+      "price": 329,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Paneer & Corn Pizza.JPG"
+    },
+    {
+      "id": "v3-l",
+      "name": "Paneer & Corn Pizza (L)",
+      "description": "Makhani Paneer & Corn",
+      "price": 499,
+      "category": "veg-pizza",
+      "subcategory": "classic",
+      "tags": [],
+      "image": "/dishes/Paneer & Corn Pizza.JPG"
+    },
+    {
+      "id": "v4-s",
+      "name": "Veg Medley (S)",
+      "description": "Onion, Mushroom, Black Olive",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Medley Pizza.JPG"
+    },
+    {
+      "id": "v4-m",
+      "name": "Veg Medley (M)",
+      "description": "Onion, Mushroom, Black Olive",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Medley Pizza.JPG"
+    },
+    {
+      "id": "v4-l",
+      "name": "Veg Medley (L)",
+      "description": "Onion, Mushroom, Black Olive",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Medley Pizza.JPG"
+    },
+    {
+      "id": "v5-s",
+      "name": "Veg. Fiesta (S)",
+      "description": "Onion, Tomato, Capsicum, Corn",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Fiesta Pizza.JPG"
+    },
+    {
+      "id": "v5-m",
+      "name": "Veg. Fiesta (M)",
+      "description": "Onion, Tomato, Capsicum, Corn",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Fiesta Pizza.JPG"
+    },
+    {
+      "id": "v5-l",
+      "name": "Veg. Fiesta (L)",
+      "description": "Onion, Tomato, Capsicum, Corn",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Fiesta Pizza.JPG"
+    },
+    {
+      "id": "v6-s",
+      "name": "Hot Mex Veggi (S)",
+      "description": "Onion, Tomato, Soya Granules, Green Chilli, Chilli Salsa",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Hot Mex Veggi Pizza.JPG"
+    },
+    {
+      "id": "v6-m",
+      "name": "Hot Mex Veggi (M)",
+      "description": "Onion, Tomato, Soya Granules, Green Chilli, Chilli Salsa",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Hot Mex Veggi Pizza.JPG"
+    },
+    {
+      "id": "v6-l",
+      "name": "Hot Mex Veggi (L)",
+      "description": "Onion, Tomato, Soya Granules, Green Chilli, Chilli Salsa",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Hot Mex Veggi Pizza.JPG"
+    },
+    {
+      "id": "v7-s",
+      "name": "Peri Peri Paneer Pizza (S)",
+      "description": "Onion, Peri Peri Paneer, Green Chilli, Coriander",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Paneer Pizza.JPG"
+    },
+    {
+      "id": "v7-m",
+      "name": "Peri Peri Paneer Pizza (M)",
+      "description": "Onion, Peri Peri Paneer, Green Chilli, Coriander",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Paneer Pizza.JPG"
+    },
+    {
+      "id": "v7-l",
+      "name": "Peri Peri Paneer Pizza (L)",
+      "description": "Onion, Peri Peri Paneer, Green Chilli, Coriander",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Paneer Pizza.JPG"
+    },
+    {
+      "id": "v8-s",
+      "name": "Spicy Paneer (S)",
+      "description": "Onion, Peri Peri, Paneer, Green Chilli, Coriander",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Paneer Pizza.JPG"
+    },
+    {
+      "id": "v8-m",
+      "name": "Spicy Paneer (M)",
+      "description": "Onion, Peri Peri, Paneer, Green Chilli, Coriander",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Paneer Pizza.JPG"
+    },
+    {
+      "id": "v8-l",
+      "name": "Spicy Paneer (L)",
+      "description": "Onion, Peri Peri, Paneer, Green Chilli, Coriander",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Paneer Pizza.JPG"
+    },
+    {
+      "id": "v9-s",
+      "name": "Pasta Pizza (S)",
+      "description": "Onion, Capsicum, Pesto Pasta, Black Olive",
+      "price": 239,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [],
+      "image": "/dishes/Pasta Pizza.JPG"
+    },
+    {
+      "id": "v9-m",
+      "name": "Pasta Pizza (M)",
+      "description": "Onion, Capsicum, Pesto Pasta, Black Olive",
+      "price": 399,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [],
+      "image": "/dishes/Pasta Pizza.JPG"
+    },
+    {
+      "id": "v9-l",
+      "name": "Pasta Pizza (L)",
+      "description": "Onion, Capsicum, Pesto Pasta, Black Olive",
+      "price": 599,
+      "category": "veg-pizza",
+      "subcategory": "perfecto",
+      "tags": [],
+      "image": "/dishes/Pasta Pizza.JPG"
+    },
+    {
+      "id": "v10-s",
+      "name": "Vegetarian Deluxe (S)",
+      "description": "Onion, Mushroom, Red Paprika, Black Olive, Green Pepper",
+      "price": 279,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Vegetarian Deluxe Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v10-m",
+      "name": "Vegetarian Deluxe (M)",
+      "description": "Onion, Mushroom, Red Paprika, Black Olive, Green Pepper",
+      "price": 459,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Vegetarian Deluxe Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v10-l",
+      "name": "Vegetarian Deluxe (L)",
+      "description": "Onion, Mushroom, Red Paprika, Black Olive, Green Pepper",
+      "price": 699,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Vegetarian Deluxe Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v11-s",
+      "name": "Paneer Pataka (S)",
+      "description": "Onion, Chipotle Paneer, Tomato, Capsicum, Red Paprika",
+      "price": 279,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Paneer Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v11-m",
+      "name": "Paneer Pataka (M)",
+      "description": "Onion, Chipotle Paneer, Tomato, Capsicum, Red Paprika",
+      "price": 459,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Paneer Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v11-l",
+      "name": "Paneer Pataka (L)",
+      "description": "Onion, Chipotle Paneer, Tomato, Capsicum, Red Paprika",
+      "price": 699,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Paneer Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v12-s",
+      "name": "Farmhouse (S)",
+      "description": "Onion, Mushroom, Golden Corn, Tomato, Coriander",
+      "price": 279,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan",
+        "popular"
+      ],
+      "image": "/dishes/Farmhouse Pizza.JPG",
+      "signature": true,
+      "popular": true
+    },
+    {
+      "id": "v12-m",
+      "name": "Farmhouse (M)",
+      "description": "Onion, Mushroom, Golden Corn, Tomato, Coriander",
+      "price": 459,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan",
+        "popular"
+      ],
+      "image": "/dishes/Farmhouse Pizza.JPG",
+      "signature": true,
+      "popular": true
+    },
+    {
+      "id": "v12-l",
+      "name": "Farmhouse (L)",
+      "description": "Onion, Mushroom, Golden Corn, Tomato, Coriander",
+      "price": 699,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "vegan",
+        "popular"
+      ],
+      "image": "/dishes/Farmhouse Pizza.JPG",
+      "signature": true,
+      "popular": true
+    },
+    {
+      "id": "v13-s",
+      "name": "Spicy Tripple Tango (S)",
+      "description": "Onion, Jalapeno, Green Chilli, Red Paprika, Green Pepper",
+      "price": 279,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Tripple Tango Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v13-m",
+      "name": "Spicy Tripple Tango (M)",
+      "description": "Onion, Jalapeno, Green Chilli, Red Paprika, Green Pepper",
+      "price": 459,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Tripple Tango Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v13-l",
+      "name": "Spicy Tripple Tango (L)",
+      "description": "Onion, Jalapeno, Green Chilli, Red Paprika, Green Pepper",
+      "price": 699,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Spicy Tripple Tango Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v14-s",
+      "name": "Tandoori Paneer (S)",
+      "description": "Onion, Capsicum, Red Paprika, Tandoori Paneer, Coriander",
+      "price": 279,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Paneer Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v14-m",
+      "name": "Tandoori Paneer (M)",
+      "description": "Onion, Capsicum, Red Paprika, Tandoori Paneer, Coriander",
+      "price": 459,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Paneer Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v14-l",
+      "name": "Tandoori Paneer (L)",
+      "description": "Onion, Capsicum, Red Paprika, Tandoori Paneer, Coriander",
+      "price": 699,
+      "category": "veg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Paneer Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "v15",
+      "name": "Veg Pizza - Tomato",
+      "description": "Single topping budget pizza with fresh tomato slices",
+      "price": 79,
+      "category": "veg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Tomato Pizza.JPG"
+    },
+    {
+      "id": "v16",
+      "name": "Veg Pizza - Onion",
+      "description": "Single topping budget pizza with fresh onions",
+      "price": 99,
+      "category": "veg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Onion Pizza.JPG"
+    },
+    {
+      "id": "v17",
+      "name": "Veg Pizza - Capsicum",
+      "description": "Single topping budget pizza with crunchy capsicum",
+      "price": 99,
+      "category": "veg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Capsicum Pizza.JPG"
+    },
+    {
+      "id": "v18",
+      "name": "Veg Pizza - Golden Corn",
+      "description": "Single topping budget pizza with sweet golden corn",
+      "price": 99,
+      "category": "veg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Golden Corn Pizza.JPG"
+    },
+    {
+      "id": "v19",
+      "name": "Veg Pizza - Paneer Fiesta",
+      "description": "Onion & Paneer budget pizza",
+      "price": 129,
+      "category": "veg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "budget"
+      ],
+      "image": "/dishes/Paneer Fiesta Pizza.JPG"
+    },
+    {
+      "id": "nv1-s",
+      "name": "Cheesy Chicken (S)",
+      "description": "Chicken Tikka & Onion",
+      "price": 179,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Cheesy Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv1-m",
+      "name": "Cheesy Chicken (M)",
+      "description": "Chicken Tikka & Onion",
+      "price": 399,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Cheesy Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv1-l",
+      "name": "Cheesy Chicken (L)",
+      "description": "Chicken Tikka & Onion",
+      "price": 499,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Cheesy Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv2-s",
+      "name": "Hot Chick (S)",
+      "description": "Capsicum, Peri Peri Chicken Tikka",
+      "price": 179,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "spicy",
+        "protein"
+      ],
+      "image": "/dishes/Hot Chick Pizza.JPG"
+    },
+    {
+      "id": "nv2-m",
+      "name": "Hot Chick (M)",
+      "description": "Capsicum, Peri Peri Chicken Tikka",
+      "price": 399,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "spicy",
+        "protein"
+      ],
+      "image": "/dishes/Hot Chick Pizza.JPG"
+    },
+    {
+      "id": "nv2-l",
+      "name": "Hot Chick (L)",
+      "description": "Capsicum, Peri Peri Chicken Tikka",
+      "price": 499,
+      "category": "nonveg-pizza",
+      "subcategory": "classic",
+      "tags": [
+        "spicy",
+        "protein"
+      ],
+      "image": "/dishes/Hot Chick Pizza.JPG"
+    },
+    {
+      "id": "nv3-s",
+      "name": "Chicken Medley (S)",
+      "description": "Onion, Mushroom, Chicken Tikka, Black Olive",
+      "price": 259,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Medley Pizza.JPG"
+    },
+    {
+      "id": "nv3-m",
+      "name": "Chicken Medley (M)",
+      "description": "Onion, Mushroom, Chicken Tikka, Black Olive",
+      "price": 459,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Medley Pizza.JPG"
+    },
+    {
+      "id": "nv3-l",
+      "name": "Chicken Medley (L)",
+      "description": "Onion, Mushroom, Chicken Tikka, Black Olive",
+      "price": 699,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Medley Pizza.JPG"
+    },
+    {
+      "id": "nv4-s",
+      "name": "Chicken Mexicana (S)",
+      "description": "Onion, Mexican Chicken Kebab, Tomato, Jalapeno, Chilli Garlic",
+      "price": 259,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Mexicana Pizza.JPG"
+    },
+    {
+      "id": "nv4-m",
+      "name": "Chicken Mexicana (M)",
+      "description": "Onion, Mexican Chicken Kebab, Tomato, Jalapeno, Chilli Garlic",
+      "price": 459,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Mexicana Pizza.JPG"
+    },
+    {
+      "id": "nv4-l",
+      "name": "Chicken Mexicana (L)",
+      "description": "Onion, Mexican Chicken Kebab, Tomato, Jalapeno, Chilli Garlic",
+      "price": 699,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Mexicana Pizza.JPG"
+    },
+    {
+      "id": "nv5-s",
+      "name": "Tikka Chicken Deluxe (S)",
+      "description": "Onion, Tikka Chicken, Green Chilli, Green Pepper",
+      "price": 259,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tikka Chicken Deluxe Pizza.JPG"
+    },
+    {
+      "id": "nv5-m",
+      "name": "Tikka Chicken Deluxe (M)",
+      "description": "Onion, Tikka Chicken, Green Chilli, Green Pepper",
+      "price": 459,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tikka Chicken Deluxe Pizza.JPG"
+    },
+    {
+      "id": "nv5-l",
+      "name": "Tikka Chicken Deluxe (L)",
+      "description": "Onion, Tikka Chicken, Green Chilli, Green Pepper",
+      "price": 699,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tikka Chicken Deluxe Pizza.JPG"
+    },
+    {
+      "id": "nv6-s",
+      "name": "Peri Peri Chicken (S)",
+      "description": "Onion, Peri Peri Chicken, Green Chilli, Coriander",
+      "price": 259,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv6-m",
+      "name": "Peri Peri Chicken (M)",
+      "description": "Onion, Peri Peri Chicken, Green Chilli, Coriander",
+      "price": 459,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv6-l",
+      "name": "Peri Peri Chicken (L)",
+      "description": "Onion, Peri Peri Chicken, Green Chilli, Coriander",
+      "price": 699,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Chicken Pizza.JPG"
+    },
+    {
+      "id": "nv7-s",
+      "name": "Italian Chicken Sausage (S)",
+      "description": "Onion, Green Pepper, Chicken Sausages, Black Olive, Chilli Garlic",
+      "price": 259,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Italian Chicken Sausage Pizza.JPG"
+    },
+    {
+      "id": "nv7-m",
+      "name": "Italian Chicken Sausage (M)",
+      "description": "Onion, Green Pepper, Chicken Sausages, Black Olive, Chilli Garlic",
+      "price": 459,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Italian Chicken Sausage Pizza.JPG"
+    },
+    {
+      "id": "nv7-l",
+      "name": "Italian Chicken Sausage (L)",
+      "description": "Onion, Green Pepper, Chicken Sausages, Black Olive, Chilli Garlic",
+      "price": 699,
+      "category": "nonveg-pizza",
+      "subcategory": "perfecto",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Italian Chicken Sausage Pizza.JPG"
+    },
+    {
+      "id": "nv8-s",
+      "name": "Tandoori Chicken (S)",
+      "description": "Onion, Green Pepper, Red Paprika, Tandoori Chicken, Coriander",
+      "price": 299,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Chicken Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv8-m",
+      "name": "Tandoori Chicken (M)",
+      "description": "Onion, Green Pepper, Red Paprika, Tandoori Chicken, Coriander",
+      "price": 569,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Chicken Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv8-l",
+      "name": "Tandoori Chicken (L)",
+      "description": "Onion, Green Pepper, Red Paprika, Tandoori Chicken, Coriander",
+      "price": 849,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tandoori Chicken Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv9-s",
+      "name": "Chicken 65 (S)",
+      "description": "Onion, Green Pepper, Red Paprika, Makhani Chicken, Mushroom",
+      "price": 299,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken 65 Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv9-m",
+      "name": "Chicken 65 (M)",
+      "description": "Onion, Green Pepper, Red Paprika, Makhani Chicken, Mushroom",
+      "price": 569,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken 65 Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv9-l",
+      "name": "Chicken 65 (L)",
+      "description": "Onion, Green Pepper, Red Paprika, Makhani Chicken, Mushroom",
+      "price": 849,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken 65 Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv10-s",
+      "name": "Chicken Delight (S)",
+      "description": "Onion, Chicken Harissa Topping, Jalapeno, Red Paprika",
+      "price": 299,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Delight Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv10-m",
+      "name": "Chicken Delight (M)",
+      "description": "Onion, Chicken Harissa Topping, Jalapeno, Red Paprika",
+      "price": 569,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Delight Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv10-l",
+      "name": "Chicken Delight (L)",
+      "description": "Onion, Chicken Harissa Topping, Jalapeno, Red Paprika",
+      "price": 849,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Delight Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv11-s",
+      "name": "Something Meaty (S)",
+      "description": "Chicken Tikka Kebab, Chicken Tikka, Peri Peri Chicken, Black Olive, Fresh Coriander",
+      "price": 299,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Something Meaty Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv11-m",
+      "name": "Something Meaty (M)",
+      "description": "Chicken Tikka Kebab, Chicken Tikka, Peri Peri Chicken, Black Olive, Fresh Coriander",
+      "price": 569,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Something Meaty Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv11-l",
+      "name": "Something Meaty (L)",
+      "description": "Chicken Tikka Kebab, Chicken Tikka, Peri Peri Chicken, Black Olive, Fresh Coriander",
+      "price": 849,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Something Meaty Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv12-s",
+      "name": "Chicken Pataka (S)",
+      "description": "Onion, Chipotle Chicken Tikka, Mushroom, Red Paprika, Green Pepper",
+      "price": 299,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv12-m",
+      "name": "Chicken Pataka (M)",
+      "description": "Onion, Chipotle Chicken Tikka, Mushroom, Red Paprika, Green Pepper",
+      "price": 569,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv12-l",
+      "name": "Chicken Pataka (L)",
+      "description": "Onion, Chipotle Chicken Tikka, Mushroom, Red Paprika, Green Pepper",
+      "price": 849,
+      "category": "nonveg-pizza",
+      "subcategory": "signature",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Pataka Pizza.JPG",
+      "signature": true
+    },
+    {
+      "id": "nv13",
+      "name": "Non-Veg Pizza - Chicken Tikka",
+      "description": "Single topping budget pizza with chicken tikka chunks",
+      "price": 139,
+      "category": "nonveg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Chicken Tikka Pizza Single.JPG"
+    },
+    {
+      "id": "nv14",
+      "name": "Non-Veg Pizza - Chicken Kebab",
+      "description": "Single topping budget pizza with chicken kebab slices",
+      "price": 159,
+      "category": "nonveg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Chicken Kebab Pizza Single.JPG"
+    },
+    {
+      "id": "nv15",
+      "name": "Non-Veg Pizza - Chicken Sausages",
+      "description": "Single topping budget pizza with chicken sausages",
+      "price": 159,
+      "category": "nonveg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Chicken Sausages Pizza Single.JPG"
+    },
+    {
+      "id": "nv16",
+      "name": "Non-Veg Pizza - Peri Peri Chicken Tikka",
+      "description": "Single topping budget pizza with peri peri chicken tikka",
+      "price": 149,
+      "category": "nonveg-pizza",
+      "subcategory": "single-topping",
+      "tags": [
+        "protein",
+        "budget",
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Chicken Pizza Single.JPG"
+    },
+    {
+      "id": "p1-v",
+      "name": "Pasta White Sauce (Veg)",
+      "description": "Creamy white sauce pasta with vegetables",
+      "price": 149,
+      "category": "pasta",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg White Sauce Pasta.JPG"
+    },
+    {
+      "id": "p1-c",
+      "name": "Pasta White Sauce (Chicken)",
+      "description": "Creamy white sauce pasta with chicken",
+      "price": 169,
+      "category": "pasta",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken White Sauce Pasta.JPG"
+    },
+    {
+      "id": "p2-v",
+      "name": "Pasta Red Sauce (Veg)",
+      "description": "Tangy tomato red sauce pasta with vegetables",
+      "price": 149,
+      "category": "pasta",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Red Sauce Pasta.JPG"
+    },
+    {
+      "id": "p2-c",
+      "name": "Pasta Red Sauce (Chicken)",
+      "description": "Tangy tomato red sauce pasta with chicken",
+      "price": 169,
+      "category": "pasta",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Red Sauce Pasta.JPG"
+    },
+    {
+      "id": "p3-v",
+      "name": "Pasta Makhani Sauce (Veg)",
+      "description": "Rich buttery makhani sauce pasta with vegetables",
+      "price": 169,
+      "category": "pasta",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Makhani Sauce Pasta.JPG"
+    },
+    {
+      "id": "p3-c",
+      "name": "Pasta Makhani Sauce (Chicken)",
+      "description": "Rich buttery makhani sauce pasta with chicken",
+      "price": 189,
+      "category": "pasta",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Makhani Sauce Pasta.JPG"
+    },
+    {
+      "id": "p4-v",
+      "name": "Pasta Tandoori Sauce (Veg)",
+      "description": "Spiced tandoori sauce pasta with vegetables",
+      "price": 169,
+      "category": "pasta",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Tandoori Sauce Pasta.JPG"
+    },
+    {
+      "id": "p4-c",
+      "name": "Pasta Tandoori Sauce (Chicken)",
+      "description": "Spiced tandoori sauce pasta with chicken",
+      "price": 189,
+      "category": "pasta",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Tandoori Sauce Pasta.JPG"
+    },
+    {
+      "id": "p5-v",
+      "name": "Pasta Mix Sauce (White & Red) (Veg)",
+      "description": "Fusion of white and red sauce pasta with vegetables",
+      "price": 169,
+      "category": "pasta",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Veg Mix Sauce Pasta.JPG"
+    },
+    {
+      "id": "p5-c",
+      "name": "Pasta Mix Sauce (White & Red) (Chicken)",
+      "description": "Fusion of white and red sauce pasta with chicken",
+      "price": 189,
+      "category": "pasta",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Mix Sauce Pasta.JPG"
+    },
+    {
+      "id": "c1-4",
+      "name": "Crispy Crunchy Chicken Wings (4 pcs)",
+      "description": "Wings (4 pcs) - Crispy and crunchy",
+      "price": 149,
+      "category": "chicken",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Crispy Crunchy Chicken [4 Pieces].JPG"
+    },
+    {
+      "id": "c1-6",
+      "name": "Crispy Crunchy Chicken Wings (6 pcs)",
+      "description": "Wings (6 pcs) - Crispy and crunchy",
+      "price": 199,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Crispy Crunchy Chicken [6 Pieces].JPG"
+    },
+    {
+      "id": "c1-8",
+      "name": "Crispy Crunchy Chicken Wings (8 pcs)",
+      "description": "Wings (8 pcs) - Crispy and crunchy",
+      "price": 269,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Crispy Crunchy Chicken [8 Pieces].JPG"
+    },
+    {
+      "id": "c1-12",
+      "name": "Crispy Crunchy Chicken Wings (12 pcs)",
+      "description": "Wings (12 pcs) - Crispy and crunchy",
+      "price": 389,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Crispy Crunchy Chicken [12 Pieces].JPG"
+    },
+    {
+      "id": "c2",
+      "name": "Chicken Popcorn",
+      "description": "Crispy chicken popcorn bites",
+      "price": 179,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Popcorn.JPG"
+    },
+    {
+      "id": "c3-4",
+      "name": "Boneless Strips (4 pcs)",
+      "description": "Juicy boneless strips (4 pcs)",
+      "price": 189,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Boneless Strips [4 Pieces].JPG"
+    },
+    {
+      "id": "c3-6",
+      "name": "Boneless Strips (6 pcs)",
+      "description": "Juicy boneless strips (6 pcs)",
+      "price": 249,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Boneless Strips [6 Pieces].JPG"
+    },
+    {
+      "id": "c3-12",
+      "name": "Boneless Strips (12 pcs)",
+      "description": "Juicy boneless strips (12 pcs)",
+      "price": 429,
+      "category": "chicken",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Boneless Strips [12 Pieces].JPG"
+    },
+    {
+      "id": "b1",
+      "name": "Aloo Tikki Burger",
+      "description": "Traditional potato patty burger with signature spices",
+      "price": 59,
+      "category": "burgers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Aloo Tikki Burger.JPG"
+    },
+    {
+      "id": "b2",
+      "name": "Veg. Zinger",
+      "description": "Crispy veg patty burger with fresh veggies",
+      "price": 129,
+      "category": "burgers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Veg Zinger Burger.JPG"
+    },
+    {
+      "id": "b3",
+      "name": "Supreme Veg. Burger",
+      "description": "Premium double decker veg burger (Extra cheese slice @ 20/-)",
+      "price": 149,
+      "category": "burgers",
+      "tags": [
+        "vegan"
+      ],
+      "image": "/dishes/Supreme Veg Burger.JPG"
+    },
+    {
+      "id": "b4",
+      "name": "Crispy Paneer Burger",
+      "description": "Rich paneer patty burger cooked to crispy perfection",
+      "price": 139,
+      "category": "burgers",
+      "tags": [],
+      "image": "/dishes/Crispy Paneer Burger.JPG"
+    },
+    {
+      "id": "b5",
+      "name": "Chicken Zinger",
+      "description": "Crispy chicken zinger fillet burger",
+      "price": 149,
+      "category": "burgers",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Chicken Zinger Burger.JPG"
+    },
+    {
+      "id": "b6",
+      "name": "Loaded Chicken Burger",
+      "description": "Loaded chicken burger with double patty and rich sauces",
+      "price": 119,
+      "category": "burgers",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Loaded Chicken Burger.JPG"
+    },
+    {
+      "id": "a1",
+      "name": "French Fries with Dip",
+      "description": "Crispy salted french fries served with spicy dip",
+      "price": 129,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/French Fries With Dip.JPG"
+    },
+    {
+      "id": "a2",
+      "name": "Peri Peri Fries with Dip",
+      "description": "Fries tossed in spicy peri peri seasoning, served with dip",
+      "price": 139,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "spicy"
+      ],
+      "image": "/dishes/Peri Peri Fries With Dip.JPG"
+    },
+    {
+      "id": "a3",
+      "name": "Veg. Pocket",
+      "description": "Crispy pastry shell pocket stuffed with tasty vegetables",
+      "price": 59,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Veg Pocket.JPG"
+    },
+    {
+      "id": "a4",
+      "name": "Garlic Bread Sticks",
+      "description": "Freshly baked garlic bread sticks served warm",
+      "price": 99,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Garlic Bread Sticks.JPG"
+    },
+    {
+      "id": "a5",
+      "name": "Cheese Garlic Bread",
+      "description": "Baked bread topped with garlic butter and melted cheese",
+      "price": 119,
+      "category": "appetizers",
+      "tags": [
+        "budget"
+      ],
+      "image": "/dishes/Cheese Garlic Bread.JPG"
+    },
+    {
+      "id": "a6",
+      "name": "Garlic Bread Spicy Supreme",
+      "description": "Garlic bread with jalapenos, sweet corn, and cheese",
+      "price": 129,
+      "category": "appetizers",
+      "tags": [
+        "spicy"
+      ],
+      "image": "/dishes/Garlic Bread Spicy Supreme.JPG"
+    },
+    {
+      "id": "a7",
+      "name": "Veggi Delight Garlic Bread",
+      "description": "Garlic bread topped with tomatoes, onions, olives, and cheese",
+      "price": 139,
+      "category": "appetizers",
+      "tags": [],
+      "image": "/dishes/Veggi Delight Garlic Bread.JPG"
+    },
+    {
+      "id": "a8",
+      "name": "Stuffed Garlic Bread",
+      "description": "Garlic bread stuffed with paneer, sweet corn, and cheese",
+      "price": 149,
+      "category": "appetizers",
+      "tags": [],
+      "image": "/dishes/Stuffed Garlic Bread.JPG"
+    },
+    {
+      "id": "a9",
+      "name": "Stuffed Chicken Garlic Bread",
+      "description": "Garlic bread stuffed with seasoned chicken and cheese",
+      "price": 169,
+      "category": "appetizers",
+      "tags": [
+        "protein"
+      ],
+      "image": "/dishes/Stuffed Chicken Garlic Bread.JPG"
+    },
+    {
+      "id": "a10",
+      "name": "Tikka Chicken Deluxe Garlic Bread",
+      "description": "Garlic bread stuffed with spicy chicken tikka and cheese",
+      "price": 169,
+      "category": "appetizers",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Tikka Chicken Deluxe Garlic Bread.JPG"
+    },
+    {
+      "id": "a11",
+      "name": "Non-Veg. Pocket",
+      "description": "Crispy pocket stuffed with spicy chicken and veggies",
+      "price": 79,
+      "category": "appetizers",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "/dishes/Non Veg Pocket.JPG"
+    },
+    {
+      "id": "a12",
+      "name": "Veg Momo",
+      "description": "Steamed veg momos served with spicy schezwan chutney",
+      "price": 89,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80"
+    },
+    {
+      "id": "a13",
+      "name": "Veg Momo (Crispy)",
+      "description": "Deep-fried crispy veg momos served with chutney",
+      "price": 119,
+      "category": "appetizers",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1553621046-f5f0e12d7cb0?w=400&q=80"
+    },
+    {
+      "id": "a14",
+      "name": "Paneer Momo",
+      "description": "Steamed paneer momos served with spicy chutney",
+      "price": 99,
+      "category": "appetizers",
+      "tags": [
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=80"
+    },
+    {
+      "id": "a15",
+      "name": "Paneer Momo (Crispy)",
+      "description": "Deep-fried crispy paneer momos served with chutney",
+      "price": 129,
+      "category": "appetizers",
+      "tags": [
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400&q=80"
+    },
+    {
+      "id": "a16",
+      "name": "Chicken Momo",
+      "description": "Steamed chicken momos served with spicy chutney",
+      "price": 119,
+      "category": "appetizers",
+      "tags": [
+        "protein",
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80"
+    },
+    {
+      "id": "a17",
+      "name": "Chicken Momo (Crispy)",
+      "description": "Deep-fried crispy chicken momos served with chutney",
+      "price": 149,
+      "category": "appetizers",
+      "tags": [
+        "protein"
+      ],
+      "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80"
+    },
+    {
+      "id": "w1",
+      "name": "Veg Wrap",
+      "description": "Fresh veggie wrap with light mayonnaise",
+      "price": 99,
+      "category": "wraps",
+      "tags": [
+        "vegan",
+        "budget"
+      ],
+      "image": "/dishes/Veg Wrap.JPG"
+    },
+    {
+      "id": "w2",
+      "name": "Paneer Wrap",
+      "description": "Rich paneer cubes wrapped with fresh veggies and dressing",
+      "price": 129,
+      "category": "wraps",
+      "tags": [],
+      "image": "/dishes/Paneer Wrap.JPG"
+    },
+    {
+      "id": "w3",
+      "name": "Chicken Tikka Wrap",
+      "description": "Spiced tandoori chicken tikka pieces wrapped in soft tortilla",
+      "price": 120,
+      "category": "wraps",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Tikka Wrap.JPG"
+    },
+    {
+      "id": "w4",
+      "name": "Chicken Jangli Wrap",
+      "description": "Spiced chicken jangli pieces wrapped with rich green chutney",
+      "price": 139,
+      "category": "wraps",
+      "tags": [
+        "protein",
+        "spicy"
+      ],
+      "image": "/dishes/Chicken Jangli Wrap.JPG"
+    },
+    {
+      "id": "bev1",
+      "name": "Oreo Shake",
+      "description": "Classic blended Oreo milkshake",
+      "price": 139,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/oreo shake.JPG"
+    },
+    {
+      "id": "bev2",
+      "name": "Brownie Shake",
+      "description": "Blended brownie shake topped with chocolate sauce",
+      "price": 139,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/chocolate shake.JPG"
+    },
+    {
+      "id": "bev3",
+      "name": "Blue Berry Shake",
+      "description": "Refreshing blueberry flavored milkshake",
+      "price": 139,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/Blue Berry Shake.JPG"
+    },
+    {
+      "id": "bev4",
+      "name": "Kit Kat Shake",
+      "description": "Creamy Kit Kat milkshake blended with chocolate sauce",
+      "price": 139,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/Kit Kat Shake.JPG"
+    },
+    {
+      "id": "bev5",
+      "name": "Mango Shake",
+      "description": "Sweet and creamy mango flavored milkshake",
+      "price": 139,
+      "category": "beverages",
+      "tags": [],
+      "image": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=400&q=80"
+    },
+    {
+      "id": "bev6",
+      "name": "Café Frappe",
+      "description": "Chilled classic cold coffee",
+      "price": 129,
+      "category": "beverages",
+      "tags": [
+        "budget"
+      ],
+      "image": "/dishes/cold coffee.JPG"
+    },
+    {
+      "id": "bev7",
+      "name": "Choco Frappe",
+      "description": "Chilled cold coffee blended with rich chocolate sauce",
+      "price": 149,
+      "category": "beverages",
+      "tags": [],
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
+    },
+    {
+      "id": "bev8",
+      "name": "Virgin Mojito",
+      "description": "Mint and lime refreshing summer quencher",
+      "price": 129,
+      "category": "beverages",
+      "tags": [
+        "budget"
+      ],
+      "image": "/dishes/Virgin Mojito.JPG"
+    },
+    {
+      "id": "bev9",
+      "name": "Green Apple",
+      "description": "Sweet and sour green apple iced drink",
+      "price": 129,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/Green Apple.JPG"
+    },
+    {
+      "id": "bev10",
+      "name": "Strawberry Quencher",
+      "description": "Refreshing strawberry flavored iced drink",
+      "price": 129,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/Strawberry Shake.JPG"
+    },
+    {
+      "id": "bev11",
+      "name": "Blue Curacao",
+      "description": "Classic citrus blue curacao iced mocktail",
+      "price": 129,
+      "category": "beverages",
+      "tags": [],
+      "image": "/dishes/Blue Curacao.JPG"
+    },
+    {
+      "id": "bev12",
+      "name": "Brownie",
+      "description": "Rich fudgy chocolate brownie",
+      "price": 99,
+      "category": "beverages",
+      "tags": [
+        "budget"
+      ],
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80"
+    },
+    {
+      "id": "bev13",
+      "name": "Sizzlin Brownie",
+      "description": "Hot chocolate brownie served on a sizzling plate",
+      "price": 150,
+      "category": "beverages",
+      "tags": [],
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80"
+    },
+    {
+      "id": "bev14",
+      "name": "Choco Lava Cake",
+      "description": "Warm chocolate cake with a molten chocolate center",
+      "price": 99,
+      "category": "beverages",
+      "tags": [
+        "budget"
+      ],
+      "image": "/dishes/Choco Lava Cake.JPG"
+    }
+  ],
+  "restaurant": {
+    "name": "Downtown Pizza",
+    "tagline": "Delicious pizza crafted with love, served with a smile.",
+    "address": "2nd Floor, Pragati Tower, Opp. St. Karen's Secondary School, Khagaul Road, Patna",
+    "phone": "94 700 18 603 / 94 700 18 605",
+    "email": "contact@downtownpizza.in",
+    "hours": {
+      "dinner": "Mon – Sun · 11:00 AM – 11:00 PM",
+      "lounge": "Mon – Sun · 11:00 AM – 11:00 PM"
+    },
+    "social": {
+      "instagram": "@downtownpizza",
+      "zomato": "Downtown Pizza"
+    },
+    "offers": [
+      "Buy 2 Medium Pizza Get 20% OFF",
+      "Buy 2 Large Pizza Get 25% OFF",
+      "Buy Large Pizza & Get Medium Pizza FREE",
+      "Buy Medium Pizza & Get Small Pizza FREE"
+    ],
+    "ringtone": {
+      "volume": "medium",
+      "notification": "custom-1782561740511-diqw",
+      "waiterCall": "custom-1782561740511-diqw",
+      "customNotification": "stored-locally",
+      "customWaiterCall": "stored-locally",
+      "customRingtones": [
+        {
+          "id": "custom-1782561740511-diqw",
+          "name": "soundreality-phone-ringtone-good-morning-417810",
+          "data": "/ringtones/uploaded/soundreality-phone-ringtone-good-morning-417810-1782561740484.mp3",
+          "builtin": false
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "id": "t-1",
+      "number": 1,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 4,
+      "y": 8,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "cozy"
+      ]
+    },
+    {
+      "id": "t-2",
+      "number": 2,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 12,
+      "y": 8,
+      "width": 5,
+      "height": 5,
+      "status": "reserved",
+      "ambience": [
+        "window"
+      ],
+      "reservedName": "Guest"
+    },
+    {
+      "id": "t-3",
+      "number": 3,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 4,
+      "y": 16,
+      "width": 5,
+      "height": 5,
+      "status": "occupied",
+      "ambience": [
+        "cozy"
+      ],
+      "occupiedBy": "Rahul Sharma"
+    },
+    {
+      "id": "t-4",
+      "number": 4,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 12,
+      "y": 16,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "window"
+      ]
+    },
+    {
+      "id": "t-5",
+      "number": 5,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 4,
+      "y": 24,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "cozy"
+      ]
+    },
+    {
+      "id": "t-6",
+      "number": 6,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "A",
+      "x": 12,
+      "y": 24,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-7",
+      "number": 7,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "B",
+      "x": 4,
+      "y": 35,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-8",
+      "number": 8,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "B",
+      "x": 12,
+      "y": 35,
+      "width": 5,
+      "height": 5,
+      "status": "occupied",
+      "occupiedBy": "Walk-in · 6:45 PM",
+      "ambience": [
+        "cozy"
+      ]
+    },
+    {
+      "id": "t-9",
+      "number": 9,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "B",
+      "x": 4,
+      "y": 43,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-10",
+      "number": 10,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 1,
+      "section": "B",
+      "x": 12,
+      "y": 43,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "cozy"
+      ]
+    },
+    {
+      "id": "t-11",
+      "number": 11,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 24,
+      "y": 8,
+      "width": 5,
+      "height": 5,
+      "status": "occupied",
+      "ambience": [
+        "center"
+      ],
+      "occupiedBy": "Table 11"
+    },
+    {
+      "id": "t-12",
+      "number": 12,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 32,
+      "y": 8,
+      "width": 5,
+      "height": 5,
+      "status": "reserved",
+      "occupiedBy": "Friends · 7:15 PM",
+      "ambience": [
+        "center"
+      ],
+      "reservedName": "Friends · 7:15 PM"
+    },
+    {
+      "id": "t-13",
+      "number": 13,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 24,
+      "y": 16,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-14",
+      "number": 14,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 32,
+      "y": 16,
+      "width": 5,
+      "height": 5,
+      "status": "occupied",
+      "ambience": [
+        "center"
+      ],
+      "occupiedBy": "Walk-in"
+    },
+    {
+      "id": "t-15",
+      "number": 15,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 24,
+      "y": 24,
+      "width": 5,
+      "height": 5,
+      "status": "reserved",
+      "reservedFor": "8:00 PM",
+      "reservedName": "Rahul",
+      "reservedParty": 2,
+      "reservedAt": "2026-06-25T14:30:00.000Z",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-16",
+      "number": 16,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 32,
+      "y": 24,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-17",
+      "number": 17,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 24,
+      "y": 32,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-18",
+      "number": 18,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "A",
+      "x": 32,
+      "y": 32,
+      "width": 5,
+      "height": 5,
+      "status": "soon",
+      "reservedFor": "8:30 PM",
+      "reservedName": "VIP Guest",
+      "reservedParty": 2,
+      "reservedAt": "2026-06-25T15:00:00.000Z",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-19",
+      "number": 19,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 24,
+      "y": 43,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-20",
+      "number": 20,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 32,
+      "y": 43,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-21",
+      "number": 21,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 24,
+      "y": 51,
+      "width": 5,
+      "height": 5,
+      "status": "occupied",
+      "occupiedBy": "Date night · 7:00 PM",
+      "ambience": [
+        "romantic"
+      ]
+    },
+    {
+      "id": "t-22",
+      "number": 22,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 32,
+      "y": 51,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-23",
+      "number": 23,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 24,
+      "y": 59,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-24",
+      "number": 24,
+      "capacity": 2,
+      "zone": "main",
+      "shape": "round",
+      "column": 2,
+      "section": "B",
+      "x": 32,
+      "y": 59,
+      "width": 5,
+      "height": 5,
+      "status": "free",
+      "ambience": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "t-25",
+      "number": 25,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "A",
+      "x": 47,
+      "y": 8,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "family"
+      ]
+    },
+    {
+      "id": "t-26",
+      "number": 26,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "A",
+      "x": 57,
+      "y": 8,
+      "width": 7,
+      "height": 6,
+      "status": "occupied",
+      "occupiedBy": "Family · 6:30 PM",
+      "ambience": [
+        "family"
+      ]
+    },
+    {
+      "id": "t-27",
+      "number": 27,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "A",
+      "x": 47,
+      "y": 18,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "family"
+      ]
+    },
+    {
+      "id": "t-28",
+      "number": 28,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "A",
+      "x": 57,
+      "y": 18,
+      "width": 7,
+      "height": 6,
+      "status": "reserved",
+      "reservedFor": "8:00 PM",
+      "reservedName": "Corporate",
+      "reservedParty": 4,
+      "reservedAt": "2026-06-25T14:30:00.000Z",
+      "ambience": [
+        "group"
+      ]
+    },
+    {
+      "id": "t-29",
+      "number": 29,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 47,
+      "y": 30,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-30",
+      "number": 30,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 57,
+      "y": 30,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-31",
+      "number": 31,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 47,
+      "y": 39,
+      "width": 7,
+      "height": 6,
+      "status": "occupied",
+      "occupiedBy": "Group · 7:30 PM",
+      "ambience": [
+        "group"
+      ]
+    },
+    {
+      "id": "t-32",
+      "number": 32,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 57,
+      "y": 39,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-33",
+      "number": 33,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 47,
+      "y": 48,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-34",
+      "number": 34,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 57,
+      "y": 48,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "romantic"
+      ]
+    },
+    {
+      "id": "t-35",
+      "number": 35,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 47,
+      "y": 57,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-36",
+      "number": 36,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "B",
+      "x": 57,
+      "y": 57,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "center"
+      ]
+    },
+    {
+      "id": "t-37",
+      "number": 37,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "C",
+      "x": 47,
+      "y": 68,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-38",
+      "number": 38,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "C",
+      "x": 57,
+      "y": 68,
+      "width": 7,
+      "height": 6,
+      "status": "occupied",
+      "occupiedBy": "Walk-in · 7:45 PM",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-39",
+      "number": 39,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "C",
+      "x": 47,
+      "y": 77,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "t-40",
+      "number": 40,
+      "capacity": 4,
+      "zone": "main",
+      "shape": "square",
+      "column": 3,
+      "section": "C",
+      "x": 57,
+      "y": 77,
+      "width": 7,
+      "height": 6,
+      "status": "free",
+      "ambience": [
+        "window"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "type": "delivery",
+      "customerName": "Admin",
+      "customerPhone": "+91 9470018603",
+      "items": [
+        {
+          "dishId": "v1-m",
+          "name": "Margherita (M)",
+          "price": 269,
+          "basePrice": 269,
+          "image": "/dishes/Margherita Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782563621439-p0xvye"
+        }
+      ],
+      "subtotal": 269,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 269,
+      "paymentMethod": "cash",
+      "paymentStatus": "pending",
+      "address": {
+        "id": "a1",
+        "label": "Restaurant",
+        "line1": "2nd Floor, Pragati Tower, Khagaul Road",
+        "city": "Patna",
+        "postcode": "800001",
+        "isDefault": true
+      },
+      "id": "ORD-8295",
+      "placedAt": "2026-06-27T12:33:46.126Z",
+      "estimatedTime": "2026-06-27T13:18:46.126Z",
+      "status": "placed",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "06:03 pm",
+          "message": "Order received"
+        }
+      ],
+      "driverName": "Vikram K.",
+      "driverLocation": {
+        "lat": 25.594,
+        "lng": 85.138
+      }
+    },
+    {
+      "type": "delivery",
+      "customerName": "Admin",
+      "customerPhone": "+91 9470018603",
+      "items": [
+        {
+          "dishId": "v1-s",
+          "name": "Margherita (S)",
+          "price": 130,
+          "basePrice": 130,
+          "image": "/dishes/Margherita Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782563543838-ato9cj"
+        }
+      ],
+      "subtotal": 130,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 130,
+      "paymentMethod": "cash",
+      "paymentStatus": "pending",
+      "address": {
+        "id": "a1",
+        "label": "Restaurant",
+        "line1": "2nd Floor, Pragati Tower, Khagaul Road",
+        "city": "Patna",
+        "postcode": "800001",
+        "isDefault": true
+      },
+      "id": "ORD-4941",
+      "placedAt": "2026-06-27T12:32:28.904Z",
+      "estimatedTime": "2026-06-27T13:17:28.904Z",
+      "status": "placed",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "06:02 pm",
+          "message": "Order received"
+        }
+      ],
+      "driverName": "Vikram K.",
+      "driverLocation": {
+        "lat": 25.594,
+        "lng": 85.138
+      }
+    },
+    {
+      "type": "delivery",
+      "customerName": "Admin",
+      "customerPhone": "+91 9470018603",
+      "items": [
+        {
+          "dishId": "v1-l",
+          "name": "Margherita (L)",
+          "price": 429,
+          "basePrice": 429,
+          "image": "/dishes/Margherita Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782563493386-3i0x9m"
+        }
+      ],
+      "subtotal": 429,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 429,
+      "paymentMethod": "cash",
+      "paymentStatus": "pending",
+      "address": {
+        "id": "a1",
+        "label": "Restaurant",
+        "line1": "2nd Floor, Pragati Tower, Khagaul Road",
+        "city": "Patna",
+        "postcode": "800001",
+        "isDefault": true
+      },
+      "id": "ORD-8703",
+      "placedAt": "2026-06-27T12:31:40.471Z",
+      "estimatedTime": "2026-06-27T13:16:40.471Z",
+      "status": "placed",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "06:01 pm",
+          "message": "Order received"
+        }
+      ],
+      "driverName": "Vikram K.",
+      "driverLocation": {
+        "lat": 25.594,
+        "lng": 85.138
+      }
+    },
+    {
+      "type": "delivery",
+      "customerName": "Admin",
+      "customerPhone": "+91 9470018603",
+      "items": [
+        {
+          "dishId": "v1-m",
+          "name": "Margherita (M)",
+          "price": 269,
+          "basePrice": 269,
+          "image": "/dishes/Margherita Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782562761663-k32ijd"
+        },
+        {
+          "dishId": "v1-s",
+          "name": "Margherita (S)",
+          "price": 130,
+          "basePrice": 130,
+          "image": "/dishes/Margherita Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782562763327-vi1s3h"
+        }
+      ],
+      "subtotal": 399,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 399,
+      "paymentMethod": "cash",
+      "paymentStatus": "pending",
+      "address": {
+        "id": "a1",
+        "label": "Restaurant",
+        "line1": "2nd Floor, Pragati Tower, Khagaul Road",
+        "city": "Patna",
+        "postcode": "800001",
+        "isDefault": true
+      },
+      "id": "ORD-2710",
+      "placedAt": "2026-06-27T12:19:44.776Z",
+      "estimatedTime": "2026-06-27T13:04:44.776Z",
+      "status": "placed",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "05:49 pm",
+          "message": "Order received"
+        }
+      ],
+      "driverName": "Vikram K.",
+      "driverLocation": {
+        "lat": 25.594,
+        "lng": 85.138
+      }
+    },
+    {
+      "type": "dine-in",
+      "customerName": "Table 11",
+      "customerPhone": "",
+      "items": [
+        {
+          "dishId": "v10-s",
+          "name": "Vegetarian Deluxe (S)",
+          "price": 279,
+          "basePrice": 279,
+          "image": "/dishes/Vegetarian Deluxe Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782556306057-ikwkeh"
+        },
+        {
+          "dishId": "v2-l",
+          "name": "Double Cheese Pizza (L)",
+          "price": 499,
+          "basePrice": 499,
+          "image": "/dishes/Double Cheese Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782557004148-79wzdi"
+        },
+        {
+          "dishId": "v2-s",
+          "name": "Double Cheese Pizza (S)",
+          "price": 190,
+          "basePrice": 190,
+          "image": "/dishes/Double Cheese Pizza.JPG",
+          "quantity": 1,
+          "cartId": "c-1782557006099-dc72sa"
+        }
+      ],
+      "subtotal": 968,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 968,
+      "tableId": "t-11",
+      "tableNumber": 11,
+      "paymentMethod": "card",
+      "id": "ORD-8047",
+      "placedAt": "2026-06-27T10:43:27.462Z",
+      "estimatedTime": "2026-06-27T11:13:27.462Z",
+      "status": "placed",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "04:13 pm",
+          "message": "Order sent to kitchen"
+        }
+      ]
+    },
+    {
+      "id": "ORD-2847",
+      "type": "delivery",
+      "customerName": "Rahul Sharma",
+      "customerPhone": "+91 9876543210",
+      "items": [
+        {
+          "dishId": "nv6-m",
+          "name": "Peri Peri Chicken (M)",
+          "price": 459,
+          "basePrice": 459,
+          "image": "/dishes/Peri Peri Chicken Pizza.JPG",
+          "quantity": 1
+        },
+        {
+          "dishId": "bev1",
+          "name": "Oreo Shake",
+          "price": 139,
+          "basePrice": 139,
+          "image": "/dishes/oreo shake.JPG",
+          "quantity": 2
+        },
+        {
+          "dishId": "a3",
+          "name": "Veg. Pocket",
+          "price": 59,
+          "basePrice": 59,
+          "image": "/dishes/Veg Pocket.JPG",
+          "quantity": 2
+        }
+      ],
+      "subtotal": 656,
+      "discount": 66,
+      "deliveryFee": 0,
+      "tip": 30,
+      "total": 620,
+      "status": "on-the-way",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "6:42 PM",
+          "message": "Order placed"
+        },
+        {
+          "status": "confirmed",
+          "time": "6:43 PM",
+          "message": "Confirmed by kitchen"
+        },
+        {
+          "status": "preparing",
+          "time": "6:45 PM",
+          "message": "Preparing your order"
+        },
+        {
+          "status": "ready",
+          "time": "7:18 PM",
+          "message": "Ready for dispatch"
+        },
+        {
+          "status": "on-the-way",
+          "time": "7:21 PM",
+          "message": "Delivery partner on the way"
+        }
+      ],
+      "address": {
+        "id": "a1",
+        "label": "Home",
+        "line1": "12, Gandhi Nagar",
+        "city": "Patna",
+        "postcode": "800001",
+        "isDefault": true
+      },
+      "placedAt": "2026-06-25T13:12:00.000Z",
+      "estimatedTime": "2026-06-25T14:30:00.000Z",
+      "driverLocation": {
+        "lat": 25.594,
+        "lng": 85.138
+      },
+      "driverName": "Vikram K.",
+      "paymentMethod": "card",
+      "paymentStatus": "paid"
+    },
+    {
+      "id": "T-09",
+      "type": "dine-in",
+      "customerName": "Table 9",
+      "customerPhone": "",
+      "items": [
+        {
+          "dishId": "v12-m",
+          "name": "Farmhouse (M)",
+          "price": 459,
+          "basePrice": 459,
+          "image": "/dishes/Farmhouse Pizza.JPG",
+          "quantity": 2
+        },
+        {
+          "dishId": "p1-v",
+          "name": "Pasta White Sauce (Veg)",
+          "price": 149,
+          "basePrice": 149,
+          "image": "/dishes/Veg White Sauce Pasta.JPG",
+          "quantity": 1
+        },
+        {
+          "dishId": "a5",
+          "name": "Cheese Garlic Bread",
+          "price": 119,
+          "basePrice": 119,
+          "image": "/dishes/Cheese Garlic Bread.JPG",
+          "quantity": 2
+        }
+      ],
+      "subtotal": 1186,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tip": 0,
+      "total": 1186,
+      "status": "preparing",
+      "timeline": [
+        {
+          "status": "placed",
+          "time": "7:42 PM",
+          "message": "Order sent to kitchen"
+        },
+        {
+          "status": "confirmed",
+          "time": "7:42 PM",
+          "message": "Acknowledged"
+        },
+        {
+          "status": "preparing",
+          "time": "7:45 PM",
+          "message": "Preparing your order"
+        }
+      ],
+      "tableId": "t-25",
+      "tableNumber": 25,
+      "placedAt": "2026-06-25T14:12:00.000Z",
+      "estimatedTime": "2026-06-25T14:55:00.000Z",
+      "paymentMethod": "card",
+      "paymentStatus": "pending"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "RES-3941",
+      "customerName": "Priya Singh",
+      "customerEmail": "priya@email.com",
+      "customerPhone": "+91 9876540099",
+      "date": "2026-06-26",
+      "time": "8:00 PM",
+      "party": 2,
+      "tableId": "t-3",
+      "tableNumber": 3,
+      "zone": "main",
+      "occasion": "Anniversary",
+      "status": "confirmed",
+      "createdAt": "2026-06-25T10:00:00.000Z"
+    }
+  ],
+  "serviceRequests": [
+    {
+      "id": "SR-8175",
+      "tableId": "t-2",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-25T11:23:21.097Z"
+    },
+    {
+      "id": "SR-5320",
+      "tableId": "t-2",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-25T11:23:23.631Z"
+    },
+    {
+      "id": "SR-2072",
+      "tableId": "t-2",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-25T11:23:25.952Z"
+    },
+    {
+      "id": "SR-9440",
+      "tableId": "t-2",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-25T11:23:26.552Z"
+    },
+    {
+      "id": "SR-6536",
+      "tableId": "t-2",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-25T11:23:30.612Z"
+    },
+    {
+      "id": "SR-4051",
+      "tableId": "t-11",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T10:43:31.285Z"
+    },
+    {
+      "id": "SR-2572",
+      "tableId": "t-25",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T10:54:44.717Z"
+    },
+    {
+      "id": "SR-8268",
+      "tableId": "t-25",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T11:18:53.983Z"
+    },
+    {
+      "id": "SR-4170",
+      "tableId": "t-25",
+      "type": "recommendation",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T11:18:57.696Z"
+    },
+    {
+      "id": "SR-2229",
+      "tableId": "t-14",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T11:25:00.660Z"
+    },
+    {
+      "id": "SR-8292",
+      "tableId": "t-25",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:03:25.596Z"
+    },
+    {
+      "id": "SR-4469",
+      "tableId": "t-25",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:03:29.526Z"
+    },
+    {
+      "id": "SR-5055",
+      "tableId": "t-25",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:03:59.441Z"
+    },
+    {
+      "id": "SR-7857",
+      "tableId": "t-25",
+      "type": "recommendation",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:17:22.338Z"
+    },
+    {
+      "id": "SR-9811",
+      "tableId": "t-25",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:17:29.028Z"
+    },
+    {
+      "id": "SR-3304",
+      "tableId": "t-25",
+      "type": "recommendation",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:17:32.345Z"
+    },
+    {
+      "id": "SR-3708",
+      "tableId": "t-25",
+      "type": "issue",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:17:33.717Z"
+    },
+    {
+      "id": "SR-9787",
+      "tableId": "t-25",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:17:35.484Z"
+    },
+    {
+      "id": "SR-5189",
+      "tableId": "t-40",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:30.673Z"
+    },
+    {
+      "id": "SR-6607",
+      "tableId": "t-40",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:31.122Z"
+    },
+    {
+      "id": "SR-1670",
+      "tableId": "t-40",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:32.826Z"
+    },
+    {
+      "id": "SR-4308",
+      "tableId": "t-40",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:34.967Z"
+    },
+    {
+      "id": "SR-1009",
+      "tableId": "t-40",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:35.713Z"
+    },
+    {
+      "id": "SR-8078",
+      "tableId": "t-40",
+      "type": "issue",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:39.439Z"
+    },
+    {
+      "id": "SR-5140",
+      "tableId": "t-40",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:18:40.701Z"
+    },
+    {
+      "id": "SR-2402",
+      "tableId": "t-36",
+      "type": "issue",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:30:51.202Z"
+    },
+    {
+      "id": "SR-6136",
+      "tableId": "t-36",
+      "type": "recommendation",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:30:53.451Z"
+    },
+    {
+      "id": "SR-1867",
+      "tableId": "t-36",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:30:55.078Z"
+    },
+    {
+      "id": "SR-4858",
+      "tableId": "t-36",
+      "type": "waiter",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:30:56.346Z"
+    },
+    {
+      "id": "SR-4447",
+      "tableId": "t-36",
+      "type": "refill",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:31:02.190Z"
+    },
+    {
+      "id": "SR-2955",
+      "tableId": "t-36",
+      "type": "recommendation",
+      "message": "",
+      "status": "resolved",
+      "createdAt": "2026-06-27T12:31:02.850Z"
+    }
+  ],
+  "promoCodes": [
+    {
+      "code": "EMBER10",
+      "type": "percent",
+      "value": 10,
+      "description": "10% off your first order"
+    },
+    {
+      "code": "GOLD25",
+      "type": "fixed",
+      "value": 25,
+      "minSpend": 100,
+      "description": "₹25 off orders over ₹100 (Gold members)"
+    },
+    {
+      "code": "WEEKEND",
+      "type": "percent",
+      "value": 15,
+      "description": "15% off weekend delivery"
+    },
+    {
+      "code": "WELCOME50",
+      "type": "fixed",
+      "value": 50,
+      "minSpend": 300,
+      "description": "₹50 off your first order over ₹300"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-admin-1",
+      "name": "Admin",
+      "email": "ankitkrverma429@gmail.com",
+      "phone": "+91 9470018603",
+      "passwordHash": "$2b$12$5HddSCcDKADpnchRfXOdbeTJRVIgg/K8/JyhP7v7V.J/0euMeX2bm",
+      "role": "admin",
+      "createdAt": "2022-01-01T00:00:00.000Z"
+    }
+  ],
+  "userProfiles": [
+    {
+      "id": "u-admin-1",
+      "name": "Admin",
+      "email": "ankitkrverma429@gmail.com",
+      "phone": "+91 9470018603",
+      "loyaltyTier": "platinum",
+      "loyaltyPoints": 4200,
+      "totalSpend": 12840,
+      "visits": 42,
+      "vipUnlocked": true,
+      "memberSince": "2022-01-01",
+      "role": "admin",
+      "addresses": [
+        {
+          "id": "a1",
+          "label": "Restaurant",
+          "line1": "2nd Floor, Pragati Tower, Khagaul Road",
+          "city": "Patna",
+          "postcode": "800001",
+          "isDefault": true
+        }
+      ],
+      "preferences": {
+        "dietary": [],
+        "favoriteItems": [
+          "v12-m",
+          "nv6-m"
+        ],
+        "allergies": []
+      }
+    }
+  ],
+  "offers": [
+    {
+      "id": "off-1",
+      "title": "Buy 2 Medium, Get 20% OFF",
+      "description": "Order any 2 medium pizzas and get a flat 20% discount on your total.",
+      "discount": "20% OFF",
+      "image": "/dishes/Farmhouse Pizza.JPG",
+      "validFrom": "2024-01-01",
+      "validTo": "2026-12-31",
+      "active": true,
+      "terms": "Valid on all medium pizzas. Cannot be combined with other offers.",
+      "order": 1
+    },
+    {
+      "id": "off-2",
+      "title": "Buy Large, Get Medium FREE",
+      "description": "Buy any large pizza and get a medium pizza absolutely free!",
+      "discount": "BOGO",
+      "image": "/dishes/Peri Peri Chicken Pizza.JPG",
+      "validFrom": "2024-01-01",
+      "validTo": "2026-12-31",
+      "active": true,
+      "terms": "Free pizza of equal or lesser value. Dine-in and delivery.",
+      "order": 2
+    },
+    {
+      "id": "off-3",
+      "title": "Weekday Lunch Special",
+      "description": "Flat 15% off on all orders placed between 11 AM – 3 PM, Monday to Friday.",
+      "discount": "15% OFF",
+      "image": "/dishes/Veg Fiesta Pizza.JPG",
+      "validFrom": "2024-01-01",
+      "validTo": "2026-12-31",
+      "active": true,
+      "terms": "Valid Monday–Friday, 11 AM – 3 PM only.",
+      "order": 3
+    },
+    {
+      "id": "off-4",
+      "title": "Family Feast Bundle",
+      "description": "2 Large Pizzas + 1 Pasta + 4 Beverages at just ₹1499.",
+      "discount": "₹1499",
+      "image": "/dishes/Vegetarian Deluxe Pizza.JPG",
+      "validFrom": "2024-06-01",
+      "validTo": "2026-12-31",
+      "active": true,
+      "terms": "Select pizzas only. Add-ons charged extra.",
+      "order": 4
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "url": "/dishes/Farmhouse Pizza.JPG",
+      "caption": "Our signature Farmhouse Pizza",
+      "category": "food",
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "gal-2",
+      "url": "/dishes/Peri Peri Chicken Pizza.JPG",
+      "caption": "Spicy Peri Peri Chicken",
+      "category": "food",
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "gal-3",
+      "url": "/dishes/Cheese Garlic Bread.JPG",
+      "caption": "Cheese Garlic Bread",
+      "category": "food",
+      "featured": false,
+      "order": 3
+    },
+    {
+      "id": "gal-4",
+      "url": "/dishes/oreo shake.JPG",
+      "caption": "Oreo Shake",
+      "category": "food",
+      "featured": true,
+      "order": 4
+    },
+    {
+      "id": "gal-5",
+      "url": "/dishes/Vegetarian Deluxe Pizza.JPG",
+      "caption": "Vegetarian Deluxe",
+      "category": "food",
+      "featured": false,
+      "order": 5
+    },
+    {
+      "id": "gal-6",
+      "url": "/contact-info.jpg",
+      "caption": "Our cozy ambience",
+      "category": "ambience",
+      "featured": true,
+      "order": 6
+    }
+  ],
+  "reviews": [],
+  "notifications": [
+    {
+      "id": "notif-1782563626128-kq66",
+      "type": "new-order",
+      "message": "New delivery order #ORD-8295 — ₹269",
+      "orderId": "ORD-8295",
+      "read": false,
+      "createdAt": "2026-06-27T12:33:46.128Z"
+    },
+    {
+      "id": "notif-1782563548905-3y4p",
+      "type": "new-order",
+      "message": "New delivery order #ORD-4941 — ₹130",
+      "orderId": "ORD-4941",
+      "read": false,
+      "createdAt": "2026-06-27T12:32:28.905Z"
+    },
+    {
+      "id": "notif-1782563500494-27pr",
+      "type": "new-order",
+      "message": "New delivery order #ORD-8703 — ₹429",
+      "orderId": "ORD-8703",
+      "read": false,
+      "createdAt": "2026-06-27T12:31:40.494Z"
+    },
+    {
+      "id": "notif-1782562784796-qsjs",
+      "type": "new-order",
+      "message": "New delivery order #ORD-2710 — ₹399",
+      "orderId": "ORD-2710",
+      "read": false,
+      "createdAt": "2026-06-27T12:19:44.796Z"
+    },
+    {
+      "id": "notif-1782557007572-e9ad",
+      "type": "new-order",
+      "message": "New dine-in order #ORD-8047 — ₹968",
+      "orderId": "ORD-8047",
+      "read": false,
+      "createdAt": "2026-06-27T10:43:27.572Z"
+    }
+  ]
+}
